@@ -15,4 +15,4 @@ I'm a graduate student in Electrical & Computer Engineering at **Duke University
 ## Get in Touch
 
 - 📧 [yw501@duke.edu](mailto:yw501@duke.edu)
-- 💼 [linkedin.com/in/yue-wu](https://linkedin.com/in/yue-wu)
+- 💼 [linkedin.com/in/yue-wu-855a15242](https://www.linkedin.com/in/yue-wu-855a15242/)
